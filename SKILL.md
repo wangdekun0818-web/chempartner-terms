@@ -57,3 +57,13 @@ description: 睿智医药业绩交流会中译英。先查术语库，再用行�
 2. 同行 CRO/CDMO 英文业绩材料
 3. 一般医药投资者关系英文
 4. 仅为建议
+
+## 可一并参考的外部技能
+
+上文「避免直译」已写明可参考 [zh-en-translation-polish](https://github.com/horacelubfa/zh-en-translation-polish)。下面五个也可以作为可用的外部技能，用来组织句子、减少直译。用词由本库决定；本库「已采用」的译法优先于这些外部技能的润色或改写建议。medical-en-zh-glossary 和 accounting-audit-en-zh 方向是英译中，不列入这里。
+
+- [academic-translation](https://github.com/infometa/workbuddyskills/tree/main/skills/academic-translation)：直译、反思、雅化，专门修 Chinglish。
+- [baoyu-translate](https://github.com/JimLiu/baoyu-skills)：重写而不是逐词翻译，并合并内置术语表和用户术语表。
+- [VerbaShift](https://github.com/huangboryac-web/verbashift)：直译、反思、联网查证、本地化重写、风格化，带翻译记忆。
+- [sci-translation-skill](https://github.com/mylc2010/sci-translation-skill)：理工和医学论文的中译英，术语表锁定后再正式翻译，后面有独立审校。
+- [medical-literature-translation](https://github.com/qitong/medical-literature-translation)：医学文献中英双向翻译，可累积术语库，新确认的术语会回写。
